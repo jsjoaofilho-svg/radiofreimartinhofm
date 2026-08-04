@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Radi Frei Martinh</title>
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+<body>
+    <div class="radio">
+        <!-- logo -->
+        <img src="img/radio.jpeg" alt="log-radio" class="logo">
+        <!-- nome e slogan-->
+         <h1>RÁDIO FREI MARTINHO FM</h1>
+
+        <div class="slogan"> A SUA RÁDIO, A NOSSA VOZ, A NOSSA CIDADE!</div>
+        <!-- faixa atual-->
+        <div class="faixa-atual" id="faixaAtual">Tocando agora: Musica 1 - SoundHelix</div>
+
+        <!-- criando o player-->
+         <audio id="player" controls src= "PlayList/Musica01.mp3" type="audio/mpeg">
+
+            Seu Navegador não suporta audio a html5.
+
+         </audio>
+
+         <!-- tempo-->
+        <div class="tempo">
+            <span id="tempoAtual">00:00</span> / <span id="tempoTotal">00:00</span>
+
+        <!-- criando a barra de progresso-->
+
+        <div class="barra" id="barra">
+           <div class="progresso" id="progresso"></div> 
+
+        </div>
+
+        <!-- criando a playlist-->
+        <div class="playlist">
+            <h3>Playlist</h3>
+            <ul id="lista">
+                <li onclick="tocarMusica(0)" class="active">Ainda e Cedo - Legião Urbana</li>
+                <li onclick="tocarMusica(1)">Ameaça Noscopia - Noscopia</li>
+                <li onclick="tocarMusica(2)">Master Of Pupperts - Metallica</li>
+                 <li onclick="tocarMusica(3)">Lamour Toujours - Gigi D'Agostino</li>
+
+            </ul>
+        </div>
+
+        <!-- criando os botões-->
+         <div class="controls">
+            <button onclick="modoAleatorio()">Aleatório</button>
+            <button onclick="modoRepetir()">Repetir</button>
+            <button onclick="modoNormal()">Mormal</button>
+
+         </div>
+
+        </div>
+
+    </div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
