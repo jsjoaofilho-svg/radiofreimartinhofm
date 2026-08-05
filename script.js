@@ -5,7 +5,7 @@ var musicas = [
     "PlayList/Musica04.mp3"
 ];
 
-var nomes = [" Ainda e Cedo - Legia Urbana", " Ameaça - Noscopia", " Master Of Pupperts - Metallica", " Lamour Toujours - Gigi D'Agostino"];
+var nomes = [" Master Of Pupperts - Metallica", " Lamour Toujours - Gigi D'Agostino", "Hail The King - Sabaton", "Hey You - Pink Floyd"];
 
 var player = document.getElementById("player");
 var indiceAtual = 0;
